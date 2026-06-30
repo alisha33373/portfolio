@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Carter | Portfolio - MERN, WordPress & API Integration Specialist</title>
+    <meta name="description" content="Portfolio of Alex Carter, a Senior Web Developer and Software Engineer specializing in MERN Stack, WordPress Custom Development, and Complex API Integrations.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <span>Alex</span>.dev
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <a href="#contact" class="btn btn-outline nav-cta-btn">Hire Me</a>
+                <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="glowing-bg-elements">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content scroll-reveal">
+                    <span class="hero-tagline">Available for Full-time Roles & Contracts</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight">Alisha</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build <span class="typing-text" id="typingText"></span>
+                    </h2>
+                    <p class="hero-desc">
+                        A results-driven Full Stack Developer & Software Engineer. I craft high-performance web applications using the MERN Stack, build scalable custom WordPress ecosystems, and engineer robust third-party API integrations that connect systems seamlessly.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Years of Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">50+</span>
+                            <span class="stat-label">Successful Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Client Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual scroll-reveal">
+                    <!-- Glassmorphism IDE Dashboard Preview -->
+                    <div class="ide-frame">
+                        <div class="ide-header">
+                            <div class="ide-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <div class="ide-tab">
+                                <i class="fa-solid fa-code text-cyan"></i> developer.js
+                            </div>
+                        </div>
+                        <div class="ide-body">
+                            <pre><code><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">name</span>: <span class="code-string">'Alex Carter'</span>,
+  <span class="code-property">role</span>: <span class="code-string">'Full Stack Software Engineer'</span>,
+  <span class="code-property">specialties</span>: [
+    <span class="code-string">'MERN Stack'</span>,
+    <span class="code-string">'Custom WordPress Dev'</span>,
+    <span class="code-string">'API Engineering'</span>
+  ],
+  <span class="code-property">codeEfficiency</span>: <span class="code-string">'99.9%'</span>,
+  <span class="code-property">currentStatus</span>: <span class="code-string">'Building high-impact web ecosystems'</span>
+};
+
+<span class="code-comment">// Let's build something extraordinary together</span>
+<span class="code-variable">developer</span>.<span class="code-method">startCollaboration</span>();</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Crafting Clean, Performant Digital Experiences</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info-col scroll-reveal">
+                        <h3>Who I Am</h3>
+                        <p class="about-paragraph">
+                            I am a passionate software engineer based in San Francisco, CA. Over the past 5 years, I've worked with startups and established enterprises to solve complex development challenges. My dual expertise in high-fidelity JavaScript frameworks (MERN) and content management systems (WordPress) allows me to recommend and build the absolute best solution for each unique project.
+                        </p>
+                        <p class="about-paragraph">
+                            I specialize in bridging the gap between front-end aesthetics and backend architecture. Whether it's crafting lightning-fast single page applications, setting up customized headless commerce engines, or creating secure custom APIs, I focus on clean code, scalability, and exceptional user experience.
+                        </p>
+                        <div class="about-personal-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Name:</span>
+                                <span class="detail-val">Alex Carter</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email:</span>
+                                <span class="detail-val"><a href="mailto:alex@carter.dev">alex@carter.dev</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location:</span>
+                                <span class="detail-val">San Francisco, CA (Remote Friendly)</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Availability:</span>
+                                <span class="detail-val">Open to New Projects</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-tabs-col scroll-reveal">
+                        <!-- Custom Tabs component -->
+                        <div class="tabs-header">
+                            <button class="tab-btn active" data-tab="journey">My Journey</button>
+                            <button class="tab-btn" data-tab="focus">Core Pillars</button>
+                            <button class="tab-btn" data-tab="credentials">Credentials</button>
+                        </div>
+                        <div class="tabs-content">
+                            <div class="tab-pane active" id="journey">
+                                <div class="timeline-simple">
+                                    <div class="simple-item">
+                                        <h4>Full-Stack Freelance Engineer</h4>
+                                        <p class="date">2023 - Present</p>
+                                        <p>Consulting with startups to architect SaaS dashboards using React and Node.js, and integrating APIs (Stripe, HubSpot, Salesforce).</p>
+                                    </div>
+                                    <div class="simple-item">
+                                        <h4>Senior WordPress Developer @ WebLab Agency</h4>
+                                        <p class="date">2021 - 2023</p>
+                                        <p>Developed custom WordPress Gutenberg blocks, high-performance headless WooCommerce backends, and bespoke plugins.</p>
+                                    </div>
+                                    <div class="simple-item">
+                                        <h4>Junior Web Developer @ Apex Systems</h4>
+                                        <p class="date">2020 - 2021</p>
+                                        <p>Supported development of HTML, CSS, JavaScript layouts, REST API integrations, and database maintenance.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="focus">
+                                <div class="focus-grid">
+                                    <div class="focus-card">
+                                        <div class="focus-icon"><i class="fa-solid fa-layer-group text-primary"></i></div>
+                                        <div class="focus-detail">
+                                            <h4>MERN Stack Applications</h4>
+                                            <p>Scalable, single page, and server-side rendered JavaScript apps built with Mongo, Express, React, and Node.</p>
+                                        </div>
+                                    </div>
+                                    <div class="focus-card">
+                                        <div class="focus-icon"><i class="fa-brands fa-wordpress text-cyan"></i></div>
+                                        <div class="focus-detail">
+                                            <h4>WordPress Architect</h4>
+                                            <p>Clean-coded custom themes, robust plugins, security audits, and Headless WordPress configurations.</p>
+                                        </div>
+                                    </div>
+                                    <div class="focus-card">
+                                        <div class="focus-icon"><i class="fa-solid fa-network-wired text-emerald"></i></div>
+                                        <div class="focus-detail">
+                                            <h4>API Orchestration</h4>
+                                            <p>Designing secure endpoints, OAuth flow setup, payment gateway integrations, and real-time webhook endpoints.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="credentials">
+                                <ul class="credentials-list">
+                                    <li>
+                                        <i class="fa-solid fa-graduation-cap text-primary"></i>
+                                        <div>
+                                            <strong>B.S. in Computer Science</strong>
+                                            <p>University of California, Berkeley (2016 - 2020)</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-certificate text-cyan"></i>
+                                        <div>
+                                            <strong>AWS Certified Developer – Associate</strong>
+                                            <p>Amazon Web Services (2024)</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-certificate text-emerald"></i>
+                                        <div>
+                                            <strong>MongoDB Certified Developer</strong>
+                                            <p>MongoDB University (2022)</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tag">Expertise</span>
+                    <h2 class="section-title">My Technical Toolkit</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Column 1: MERN Stack -->
+                    <div class="skills-col scroll-reveal">
+                        <div class="skills-col-header">
+                            <i class="fa-solid fa-cubes text-primary"></i>
+                            <h3>MERN Stack</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js (Next.js / Redux)</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js / Express</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MongoDB (Mongoose)</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>REST & GraphQL APIs</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: WordPress Development -->
+                    <div class="skills-col scroll-reveal">
+                        <div class="skills-col-header">
+                            <i class="fa-brands fa-wordpress-simple text-cyan"></i>
+                            <h3>WordPress Ecosystem</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Custom Themes (Gutenberg / FSE)</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Custom Plugin Development</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>WooCommerce Customization</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Headless WP & WP Rest API</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: API Integration -->
+                    <div class="skills-col scroll-reveal">
+                        <div class="skills-col-header">
+                            <i class="fa-solid fa-circle-nodes text-emerald"></i>
+                            <h3>API & Integrations</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Payment Gateways (Stripe, PayPal)</span>
+                                    <span>94%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 94%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>CRM Systems (HubSpot, Salesforce)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Authentication (OAuth, JWT, Auth0)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Webhooks & Event-Driven APIs</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Tools -->
+                <div class="tools-showcase scroll-reveal">
+                    <h4>Other Technologies & Frameworks I Work With</h4>
+                    <div class="tools-grid">
+                        <div class="tool-tag"><i class="fa-brands fa-git-alt text-orange"></i> Git & GitHub</div>
+                        <div class="tool-tag"><i class="fa-brands fa-docker text-cyan"></i> Docker</div>
+                        <div class="tool-tag"><i class="fa-brands fa-aws text-yellow"></i> AWS</div>
+                        <div class="tool-tag"><i class="fa-brands fa-sass text-pink"></i> SASS / CSS3</div>
+                        <div class="tool-tag"><i class="fa-brands fa-js-square text-yellow"></i> TypeScript</div>
+                        <div class="tool-tag"><i class="fa-solid fa-shield-halved text-emerald"></i> JWT & Web Security</div>
+                        <div class="tool-tag"><i class="fa-brands fa-figma text-purple"></i> Figma UI/UX</div>
+                        <div class="tool-tag"><i class="fa-solid fa-server text-cyan"></i> Nginx / Apache</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Recent Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="project-filters scroll-reveal">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="mern">MERN Stack</button>
+                    <button class="filter-btn" data-filter="wp">WordPress</button>
+                    <button class="filter-btn" data-filter="api">API Integrations</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid scroll-reveal">
+                    <!-- Project 1: MERN Dashboard -->
+                    <div class="project-card mern" data-category="mern">
+                        <div class="project-img-wrapper">
+                            <img src="assets/mern_dashboard.jpg" alt="MERN Dashboard Project">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="#" class="overlay-link-btn" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="overlay-link-btn" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category-tag">MERN STACK</span>
+                            <h3>DevConnect SaaS Platform</h3>
+                            <p>A full-stack collaborative ecosystem for software engineers featuring rich user spaces, live workspace sharing, and WebSocket-driven messaging channels.</p>
+                            <div class="project-tags">
+                                <span>React.js</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                                <span>Socket.io</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: WordPress custom theme -->
+                    <div class="project-card wp" data-category="wp">
+                        <div class="project-img-wrapper">
+                            <img src="assets/wp_agency.jpg" alt="WordPress Custom Theme">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="#" class="overlay-link-btn" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="overlay-link-btn" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category-tag">WORDPRESS</span>
+                            <h3>EcoSphere Custom Theme</h3>
+                            <p>A highly optimized, SEO-friendly custom theme using WordPress Full Site Editing (FSE) and custom Gutenberg blocks, engineered for speed and fluid animations.</p>
+                            <div class="project-tags">
+                                <span>WordPress</span>
+                                <span>PHP</span>
+                                <span>Gutenberg</span>
+                                <span>JavaScript</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: API Integration Middleware -->
+                    <div class="project-card api" data-category="api">
+                        <div class="project-img-wrapper">
+                            <img src="assets/api_nodes.jpg" alt="API Integration Project">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="#" class="overlay-link-btn" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="overlay-link-btn" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category-tag">API INTEGRATION</span>
+                            <h3>Stripe Ledger Sync Engine</h3>
+                            <p>A robust middleware system that binds WooCommerce stores to complex Stripe accounting ledgers, automating real-time dynamic taxes, invoice emails, and ledger reporting.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>Stripe API</span>
+                                <span>Webhooks</span>
+                                <span>Redis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Headless WP Ecommerce -->
+                    <div class="project-card wp mern" data-category="wp mern">
+                        <div class="project-img-wrapper">
+                            <img src="assets/wp_agency.jpg" alt="Headless WooCommerce Project">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="#" class="overlay-link-btn" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="overlay-link-btn" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category-tag">MERN + WORDPRESS</span>
+                            <h3>LuxuryGlow Headless Store</h3>
+                            <p>A high-end e-commerce store with a React.js (Next.js) frontend pulling products from a WordPress WooCommerce backend using WPGraphQL for speed and SEO optimization.</p>
+                            <div class="project-tags">
+                                <span>Next.js</span>
+                                <span>WPGraphQL</span>
+                                <span>WooCommerce</span>
+                                <span>WordPress</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Taskflow Workspace -->
+                    <div class="project-card mern api" data-category="mern api">
+                        <div class="project-img-wrapper">
+                            <img src="assets/mern_dashboard.jpg" alt="MERN Kanban Project">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="#" class="overlay-link-btn" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="overlay-link-btn" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category-tag">MERN + API</span>
+                            <h3>Taskflow Workspace Dashboard</h3>
+                            <p>An interactive, real-time Kanban system using Node.js backend. Integrated with Slack API and Google Workspace for automated cross-platform task updates.</p>
+                            <div class="project-tags">
+                                <span>React.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                                <span>Slack API</span>
+                                <span>Google Calendar API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Social Hub API orchestration -->
+                    <div class="project-card api" data-category="api">
+                        <div class="project-img-wrapper">
+                            <img src="assets/api_nodes.jpg" alt="API Orchestrator Project">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="#" class="overlay-link-btn" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="overlay-link-btn" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category-tag">API INTEGRATION</span>
+                            <h3>OmniChannel Notification Hub</h3>
+                            <p>A service that aggregates message queues from Twilio (SMS), SendGrid (Email), Pushy (Push Notifications), and Discord Webhooks behind a unified secure gateway REST API.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>Twilio API</span>
+                                <span>SendGrid</span>
+                                <span>JWT Auth</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tag">Career History</span>
+                    <h2 class="section-title">My Professional Timeline</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline scroll-reveal">
+                    <div class="timeline-container left">
+                        <div class="timeline-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3>Senior Full-Stack Freelance Consultant</h3>
+                            <span class="company-name">Remote, Global</span>
+                            <p>
+                                Contracted with high-growth startups to build robust technical foundations. Architected MERN SaaS dashboards, resolved complex Stripe and HubSpot API synchronizations, and audited large WordPress WooCommerce platforms for security and loading speed improvements (increased core web vitals by ~45%).
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-container right">
+                        <div class="timeline-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021 - 2023</span>
+                            <h3>Senior WordPress & API Developer</h3>
+                            <span class="company-name">WebLab Digital Agency (SF, CA)</span>
+                            <p>
+                                Led a developer team responsible for high-traffic corporate websites and custom Gutenberg theme architectures. Programmed over 15+ custom PHP/JS plugins. Standardized custom React component libraries that connected headless WooCommerce installations to next.js frontend clients.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-container left">
+                        <div class="timeline-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2020 - 2021</span>
+                            <h3>Associate Software Engineer</h3>
+                            <span class="company-name">Apex Systems (Berkeley, CA)</span>
+                            <p>
+                                Developed REST API handlers and user interfaces in React.js for enterprise resource planning dashboards. Worked extensively with relational databases and MongoDB. Created documentation and automated unit tests for key integration points.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-container right">
+                        <div class="timeline-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2016 - 2020</span>
+                            <h3>B.S. Computer Science</h3>
+                            <span class="company-name">University of California, Berkeley</span>
+                            <p>
+                                Specialized in Software Engineering, Databases, and Web Architectures. Active member of the computer science student community. Finished project thesis on decentralized peer-to-peer data replication structures.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information Card -->
+                    <div class="contact-info scroll-reveal">
+                        <h3>Let's collaborate on your next project</h3>
+                        <p class="contact-subtext">Have a challenging MERN development need, a custom WordPress build, or need complex API pipelines built? Reach out, and let's turn your vision into code.</p>
+
+                        <div class="info-details-list">
+                            <div class="info-detail-card">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span>Write Me An Email</span>
+                                    <strong><a href="mailto:alex@carter.dev">alex@carter.dev</a></strong>
+                                </div>
+                            </div>
+
+                            <div class="info-detail-card">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span>Based In</span>
+                                    <strong>San Francisco, CA (PST Timezone)</strong>
+                                </div>
+                            </div>
+
+                            <div class="info-detail-card">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-business-time"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span>Work Options</span>
+                                    <strong>Full-time Roles & Contracts</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="social-links-container">
+                            <h4>Find me on social media</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link-item" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="social-link-item" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#" class="social-link-item" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" class="social-link-item" aria-label="WordPress"><i class="fa-brands fa-wordpress"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-container scroll-reveal">
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-user input-icon"></i>
+                                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                    </div>
+                                    <span class="error-msg" id="nameError">Name is required.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-envelope input-icon"></i>
+                                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                    </div>
+                                    <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-pen-nib input-icon"></i>
+                                    <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Job Opportunity" required>
+                                </div>
+                                <span class="error-msg" id="subjectError">Subject is required.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <div class="input-wrapper textarea-wrapper">
+                                    <i class="fa-solid fa-message input-icon"></i>
+                                    <textarea id="message" name="message" rows="6" placeholder="Tell me about your project, timeline, and budget details..." required></textarea>
+                                </div>
+                                <span class="error-msg" id="messageError">Message cannot be empty.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block submit-btn" id="formSubmitBtn">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+
+                            <div class="form-status-alert success" id="formSuccessAlert">
+                                <i class="fa-solid fa-circle-check"></i> Message sent successfully! I will get back to you within 24 hours.
+                            </div>
+                            <div class="form-status-alert error" id="formErrorAlert">
+                                <i class="fa-solid fa-circle-exclamation"></i> Something went wrong. Please check the fields and try again.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span>Alex</span>.dev
+                </a>
+                <p>Architecting full-stack JS web applications, custom CMS solutions, and integrated workflows that drive commercial success.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Sitemap</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-services">
+                <h4>What I Do</h4>
+                <ul>
+                    <li>React & Node Development</li>
+                    <li>WordPress theme & Plugin Customization</li>
+                    <li>WooCommerce Storefronts</li>
+                    <li>OAuth & REST API Integrations</li>
+                    <li>Headless Web Platforms</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Alex Carter. All rights reserved.</p>
+                <div class="footer-meta">
+                    <span>Made with vanilla CSS and JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
